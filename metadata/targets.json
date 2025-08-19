@@ -1,0 +1,15 @@
+{
+ "signatures": [
+  {
+   "keyid": "532451feaa09cdf1927f140351963bf12348e6189973f42f463ada4db8ebd0f2",
+   "sig": "b5874742d4e6d18975146a465df523603ea9bcfa266731404e6d45ac641250cab35ef730a642b6d9269afe12c74f0e2ba9a15f13bd1f64eacfe8f9d0ed881506"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "expires": "2025-08-20T11:38:53Z",
+  "spec_version": "1.0.31",
+  "targets": {},
+  "version": 1
+ }
+}
